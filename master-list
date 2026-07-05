@@ -1461,7 +1461,7 @@ dimwishlist:item=3814261872&perks=1511100135,3966416502
 
 [GHOSTS]
 
-COLD COMFORT - EA/BAS-AC
+COLD COMFORT - recon-EA/BAS-AC 
 dimwishlist:item=839786290&perks=968510818,3078487919
 dimwishlist:item=291447487&perks=3987942396,3078487919
 dimwishlist:item=1817605554&perks=3987942396,3078487919
@@ -1469,6 +1469,7 @@ dimwishlist:item=2126543269&perks=3987942396,3078487919
 dimwishlist:item=2760833884&perks=3987942396,3078487919
 
 dimwishlist:item=2287287549&perks=968510818,3764420437
+dimwishlist:item=2287287549&perks=1523832109,3764420437
 
 NEW PACIFIC EPITAPH - DEMO/REDIRECT - rs/cr * CR/RT
 dimwishlist:item=1125217994&perks=3523296417,3201496230
@@ -3288,8 +3289,9 @@ dimwishlist:item=1389546626&perks=1168162263,831391274
 dimwishlist:item=1389546626&perks=2387244414,3619207468
 
 Solstice
-something new - wellspring/demo
+something new - wellspring/demo + rs/hs
 dimwishlist:item=1856262127&perks=,3592538738,3523296417
+dimwishlist:item=1705150753&perks=1955165503,124408337
 
 compass rose - turnabout/trench - QD/snap
 dimwishlist:item=2591111628&perks=,2209918983,2360754333
